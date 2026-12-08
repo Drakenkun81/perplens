@@ -3,7 +3,7 @@ export const dynamic = "force-dynamic";
 // funding rate, 1H candles for realized volatility. Solana-ecosystem
 // symbols first — the underlyings traded on Solana perp venues
 // (Drift, Phoenix, Jupiter Perps).
-const SYMBOLS = ["SOL","JUP","PYTH","WIF","BONK","RAY","ORCA","JTO","BTC","ETH"];
+const SYMBOLS = ["SOL","JUP","PYTH","WIF","BONK","RAY","RENDER","JTO","BTC","ETH"];
 async function j(u:string){const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw new Error(u+" "+r.status);const d=await r.json();if(d.code!=="0")throw new Error(u+" code "+d.code);return d.data;}
 export async function GET(){
   try{

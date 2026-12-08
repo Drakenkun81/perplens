@@ -7,7 +7,7 @@ faster. PerpLens is a read-only risk terminal for perp traders:
 
 - **Anomaly board** — live price, 24h move, funding rate, realized volatility
   (annualized, from 1h klines) and a blended anomaly score flagging
-  liquidation-cascade conditions across SOL/JUP/PYTH/WIF/BONK/RAY/ORCA/JTO
+  liquidation-cascade conditions across SOL/JUP/PYTH/WIF/BONK/RAY/RENDER/JTO
   perps plus BTC/ETH benchmarks, with 48h sparklines.
 - **Liquidation calculator** — isolated-margin liquidation price with
   maintenance-margin input, distance-to-liquidation, position size, notional
